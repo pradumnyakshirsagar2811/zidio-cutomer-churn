@@ -1,0 +1,39 @@
+{
+  "rf_classification_report": {
+    "0": {
+      "precision": 0.8044982698961938,
+      "recall": 0.9810126582278481,
+      "f1-score": 0.8840304182509505,
+      "support": 474
+    },
+    "1": {
+      "precision": 0.5909090909090909,
+      "recall": 0.10317460317460317,
+      "f1-score": 0.17567567567567569,
+      "support": 126
+    },
+    "accuracy": 0.7966666666666666,
+    "macro avg": {
+      "precision": 0.6977036804026424,
+      "recall": 0.5420936307012256,
+      "f1-score": 0.5298530469633131,
+      "support": 600
+    },
+    "weighted avg": {
+      "precision": 0.7596445423089022,
+      "recall": 0.7966666666666666,
+      "f1-score": 0.7352759223101428,
+      "support": 600
+    }
+  },
+  "rf_roc_auc": 0.7040804366753733,
+  "features": [
+    "age",
+    "tenure_months",
+    "monthly_spend",
+    "num_logins_30d",
+    "days_since_last_purchase",
+    "signup_days_ago",
+    "gender_enc"
+  ]
+}
